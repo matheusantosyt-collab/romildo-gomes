@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="José Romildo Ramos Ferreira Gomes, advogado em Recife. Direito Empresarial com foco em questões tributárias e nas relações com o poder público.">
+<script>
+  try {
+    if (localStorage.getItem('rg-tema') === 'escuro') document.documentElement.dataset.tema = 'escuro'
+  } catch {}
+</script>
+<title>Romildo Gomes | Advocacia Empresarial em Recife</title>
+<link rel="icon" href="assets/rg.svg">
+<link rel="preload" as="image" href="assets/encontro.webp">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="estilo.css">
+<script src="site.js" defer></script>
+</head>
+<body class="home">
+<div id="espera" role="status" aria-label="Carregando página">
+  <div class="palco">
+    <span class="facho" aria-hidden="true"></span>
+    <img src="assets/rg.svg" width="84" height="85" alt="">
+  </div>
+</div>
+<script>
+  let apresentar = !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches
+  try {
+    if (sessionStorage.getItem('rg-abertura')) apresentar = false
+    if (apresentar) sessionStorage.setItem('rg-abertura', '1')
+  } catch {}
+  if (apresentar) document.documentElement.classList.add('carregando')
+  window.setTimeout(() => document.documentElement.classList.remove('carregando'), 3500)
+</script>
+    <svg class="hidden" aria-hidden="true">
+      <defs>
+        <filter
+          id="glass-distortion"
+          x="0%"
+          y="0%"
+          width="100%"
+          height="100%"
+          filterUnits="objectBoundingBox"
+        >
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.01 0.01"
+            numOctaves="1"
+            seed="5"
+            result="turbulence"
+          />
+
+          <feComponentTransfer in="turbulence" result="mapped">
+            <feFuncR type="gamma" amplitude="1" exponent="10" offset="0.5" />
+            <feFuncG type="gamma" amplitude="0" exponent="1" offset="0" />
+            <feFuncB type="gamma" amplitude="0" exponent="1" offset="0.5" />
+          </feComponentTransfer>
+
+          <feGaussianBlur in="turbulence" stdDeviation="3" result="softMap" />
+
+          <feSpecularLighting
+            in="softMap"
+            surfaceScale="5"
+            specularConstant="1"
+            specularExponent="100"
+            lighting-color="white"
+            result="specLight"
+          >
+            <fePointLight x="-200" y="-200" z="300" />
+          </feSpecularLighting>
+
+          <feComposite
+            in="specLight"
+            operator="arithmetic"
+            k1="0"
+            k2="1"
+            k3="1"
+            k4="0"
+            result="litImage"
+          />
+
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="softMap"
+            scale="150"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          />
+        </filter>
+      </defs>
+    </svg>
+
+    <a class="sr-only focus:not-sr-only" href="#main">
+      Pular para o conteúdo
+    </a>
+
+    <header
+  class="fixed left-0 right-0 z-40 px-5 top-6 site-header lg:px-5"
+>
+  <div class="py-7 lg:mx-5 container-padding lg:py-7 lg:container lg:mx-auto liquid-glass-wrapper" style="--glass-displacement: 100;">
+
+    <div class="liquid-glass-effect" aria-hidden="true"></div>
+    <div class="liquid-glass-tint" aria-hidden="true"></div>
+    <div class="liquid-glass-shine" aria-hidden="true"></div>
+    <div class="progresso" aria-hidden="true"></div>
+
+    <div class="liquid-glass-content">
+      <div id="swup-header" class="transition-fade">
+        <div class="flex flex-wrap items-center justify-between gap-x-8 h-full">
+<a class="identidade" href="#inicio" aria-label="Romildo Gomes Advocacia, início"><img src="assets/rg.svg" width="45" height="46" alt=""></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"></button>
+<nav id="nav" aria-label="Seções"><ul class="navigation-menu text-nav md:text-nav-lg text-primary">
+<li><a href="#atuacao">Atuação</a></li>
+<li><a href="#atendimento">Primeira conversa</a></li>
+<li><a href="#advogado">O advogado</a></li>
+</ul></nav>
+<a class="atalho" href="#contato">Contato</a>
+<label class="theme-switch" title="Alternar tema">
+  <input type="checkbox" class="theme-switch__checkbox" role="switch" aria-label="Modo escuro">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path class="lua" d="M20.5 14.1A9 9 0 0 1 9.9 3.5 8.9 8.9 0 1 0 20.5 14.1Z"/>
+    <g class="sol"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1"/></g>
+  </svg>
+</label>
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+    <div class="swup-wrapper">
+      <div id="swup" class="transition-fade">
+        <main id="main" class="main">
+                 <div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow"><section class="relative w-full flex items-end overflow-hidden alignfull wp-block-hero"
+ id="inicio">
+    <div class="panorama" aria-hidden="true">
+      <img class="vista" src="assets/encontro.webp" alt="" fetchpriority="high">
+      <img class="vista" data-src="assets/ponte.webp" alt="">
+      <img class="vista" data-src="assets/recife.webp" alt="">
+    </div>
+    <button id="pausa" hidden aria-label="Pausar animação">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+          <div class="absolute inset-0 bg-hero-text-overlay" aria-hidden="true"></div>
+      
+  <div class="relative z-10 container mx-auto container-padding w-full pb-12 hero-content">
+          <div class="acf-block-container space-y-6">
+
+<h1 class="wp-block-heading has-white-color has-text-color has-link-color wp-elements-1">Direito para quem decide<br> o futuro da empresa.</h1>
+
+</div>
+      </div>
+</section>
+</div>
+<section id="atuacao" class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
+<h2 class="wp-block-heading has-text-align-center is-style-subtitle">Áreas de atuação</h2>
+<div class="post-grid-block align wp-block-post-grid">
+            <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0"
+            
+        >
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/recife.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 42h40M9 42V12l19-6v36m0-24h11v24M15 16h1m5-2h1m-7 9h1m5-2h1m-7 9h1m5-2h1m11-4h1m-1 6h1M16 42v-6h6v6"/></svg>
+  <span class="titulo-tema">Direito Empresarial</span>
+  <span class="exemplo">Abertura de filiais e parcerias</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Assessoria a empresas, startups e investidores em decisões sobre a estrutura do negócio, a entrada em novos mercados e a relação com parceiros comerciais.</p></template>
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/mesa.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h28v36l-5-3-5 3-4-3-4 3-5-3-5 3ZM16 13h16M17 32l14-13M21 21a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm10 9a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>
+  <span class="titulo-tema">Direito Tributário</span>
+  <span class="exemplo">Tributos e autuações</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Análise da incidência de tributos nas operações da empresa, revisão de obrigações fiscais e atuação em discussões sobre cobranças e autuações.</p></template>
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/ponte.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 17 24 6l20 11H4Zm6 5v14m9-14v14m10-14v14m9-14v14M7 38h34M4 42h40"/></svg>
+  <span class="titulo-tema">Direito Administrativo</span>
+  <span class="exemplo">Licenças e fiscalizações</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Orientação nas relações com o poder público, incluindo licenças, procedimentos de fiscalização e defesa em processos administrativos.</p></template>
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/mesa.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 13V6H8v36h26v-9M14 14h13m-13 6h9m-9 6h5m-5 9h5m5-5 14-14 4 4-14 14-6 2 2-6Zm11-11 4 4"/></svg>
+  <span class="titulo-tema">Contratos comerciais</span>
+  <span class="exemplo">Prazos, garantias e rescisão</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Elaboração e revisão de contratos com clientes, fornecedores e parceiros. O trabalho abrange condições de pagamento, garantias, responsabilidades e formas de encerramento.</p></template>
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/encontro.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 41V29h7v12zm14 0V23h7v18zm14 0V16h7v25zM5 21l12-10 7 4L39 5M30 5h9v8"/></svg>
+  <span class="titulo-tema">Sócios e investimentos</span>
+  <span class="exemplo">Entrada e saída de sócios</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Análise de acordos entre sócios e condições de investimento, com atenção aos direitos de voto, à distribuição de resultados e às regras para saída da sociedade.</p></template>
+<button class="grid-card" aria-haspopup="dialog">
+  <span class="foto-tema" aria-hidden="true"><img loading="lazy" decoding="async" alt="" data-src="assets/fachada.webp"></span>
+  <span class="facho" aria-hidden="true"></span>
+  <svg class="simbolo" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 29v13H7V6h18l6 6v4M24 6v8h7M13 20h11m-11 6h6m-6 7h6M43 25a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM28 25l3 3 7-7"/></svg>
+  <span class="titulo-tema">Licitações e contratos públicos</span>
+  <span class="exemplo">Editais e habilitação</span>
+  <span class="mais" aria-hidden="true"></span>
+</button>
+<template><p>Leitura de editais, avaliação dos requisitos de habilitação e acompanhamento da execução de contratos com a administração pública.</p></template>
+                                    </div>
+    </div>
+</section>
+<section id="atendimento" class="wp-block-group" aria-labelledby="primeira-conversa">
+ <div class="conversa">
+  <div class="cenas" aria-hidden="true">
+   <figure style="--ordem:1">
+    <img loading="lazy" decoding="async" src="assets/ponte.webp" alt="">
+    <figcaption>Prazo e contexto</figcaption>
+   </figure>
+   <figure style="--ordem:2">
+    <img loading="lazy" decoding="async" src="assets/mesa.webp" alt="">
+    <figcaption>Documentos</figcaption>
+   </figure>
+   <figure style="--ordem:3">
+    <img loading="lazy" decoding="async" src="assets/recife.webp" alt="">
+    <figcaption>Análise jurídica</figcaption>
+   </figure>
+   <figure style="--ordem:4">
+    <img loading="lazy" decoding="async" src="assets/encontro.webp" alt="">
+    <figcaption>Agendamento</figcaption>
+   </figure>
+  </div>
+  <div class="guia">
+   <h2 id="primeira-conversa">Primeira conversa</h2>
+   <p>Você fala diretamente comigo, da primeira dúvida à decisão sobre os próximos passos.</p>
+   <div class="perguntas">
+    <div class="etapa" style="--ordem:1">
+     <h3><button type="button" class="pergunta" id="questao-1" aria-controls="resposta-1" disabled>
+      <span class="ponto" aria-hidden="true">01</span>Quando procurar orientação?
+     </button></h3>
+     <div id="resposta-1" class="resposta" role="region" aria-labelledby="questao-1">
+      <div><p>Antes de assinar um contrato, apresentar uma proposta ou assumir outra obrigação. Se você já recebeu uma notificação, confira a data de recebimento e o prazo de resposta.</p></div>
+     </div>
+    </div>
+    <div class="etapa" style="--ordem:2">
+     <h3><button type="button" class="pergunta" id="questao-2" aria-controls="resposta-2" disabled>
+      <span class="ponto" aria-hidden="true">02</span>O que levar à primeira conversa?
+     </button></h3>
+     <div id="resposta-2" class="resposta" role="region" aria-labelledby="questao-2">
+      <div><p>Explique a decisão que precisa tomar e os prazos envolvidos. Separe contratos, notificações e outros documentos relacionados. Aguarde orientação para enviá-los com segurança.</p></div>
+     </div>
+    </div>
+    <div class="etapa" style="--ordem:3">
+     <h3><button type="button" class="pergunta" id="questao-3" aria-controls="resposta-3" disabled>
+      <span class="ponto" aria-hidden="true">03</span>Como meu caso será analisado?
+     </button></h3>
+     <div id="resposta-3" class="resposta" role="region" aria-labelledby="questao-3">
+      <div><p>Examino os documentos e as questões jurídicas da operação. Apresento as alternativas e os riscos de cada uma. Juntos, definimos os próximos passos e os responsáveis por cada ação.</p></div>
+     </div>
+    </div>
+    <div class="etapa" style="--ordem:4">
+     <h3><button type="button" class="pergunta" id="questao-4" aria-controls="resposta-4" disabled>
+      <span class="ponto" aria-hidden="true">04</span>Como agendar um horário?
+     </button></h3>
+     <div id="resposta-4" class="resposta" role="region" aria-labelledby="questao-4">
+      <div><p>Envie seu nome, o assunto e sua disponibilidade pelo <a class="canal" href="https://wa.me/5581993016666" target="_blank" rel="noopener noreferrer">WhatsApp <svg class="direcao" aria-hidden="true" viewBox="0 0 20 20"><path transform="rotate(45 10 10)" d="M10 18V2M3 9l7-7 7 7"/></svg></a>. Evite compartilhar informações confidenciais no primeiro contato.</p></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="advogado" class="wp-block-group">
+  <div class="perfil">
+    <div class="bio">
+      <h2 class="is-style-subtitle">O advogado</h2>
+      <p class="nome">José Romildo Ramos Ferreira Gomes</p>
+      <p class="registro">OAB/PE 17.048</p>
+      <p class="apresentacao">Sou advogado em Recife e assessoro empresas e investidores em questões empresariais, tributárias e administrativas.</p>
+      <p>Ao avaliar a abertura de uma filial, por exemplo, analiso o contrato de locação, as licenças necessárias e o impacto dos tributos nos custos da operação. Assim, você conhece os riscos antes de assumir compromissos.</p>
+<a
+  href="#contato"
+  class="group inline-flex items-center text-primary text-small no-underline hover:no-underline"
+
+>
+  <span class="relative inline-block w-4 h-4 flex-shrink-0">
+    <span class="absolute inset-0 bg-primary rounded-full transition-all duration-300 ease-out origin-center group-hover:scale-[3] group-hover:bg-diamond-gradient"></span>
+  </span>
+
+  <span class="ml-3 transition-all duration-300 ease-out group-hover:ml-5">Entre em contato</span>
+</a>
+
+    </div>
+    <div class="retrato">
+      <img width="1122" height="1402" src="assets/fachada.webp" alt="Detalhe de fachada iluminada pelo sol" loading="lazy">
+    </div>
+  </div>
+</section>
+          </main>
+      </div>
+    </div>
+
+    <div id="swup-footer" class="shrink-0 transition-fade">
+      <footer id="contato" aria-label="Contato" class="site-footer relative">
+  <div class="rodape">
+    <h2>Agende uma conversa</h2>
+    <div class="whatsapp">
+      <a class="enviar" href="https://wa.me/5581993016666?text=Ol%C3%A1%2C%20Romildo.%20Gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.8a9.5 9.5 0 0 1-14 8.4L2 22l1.6-5.5a9.5 9.5 0 1 1 17.9-4.7Z"/><path fill="currentColor" stroke="none" d="M8 6.9c.4-.2 1-.1 1.2.3l1.1 2.4c.2.4-.3.9-.8 1.5-.2.2-.1.4.1.7a8 8 0 0 0 3.3 2.9c.4.2.6.2.8-.1l1.1-1.3c.2-.2.4-.2.8 0l2.1 1c.4.2.3.6.2 1-.2 1.2-1.6 2.2-3 2-2.8-.4-6.3-3.1-7.6-5.5-1.2-2-1-3.9.7-4.9Z"/></svg>
+        Falar pelo WhatsApp
+      </a>
+      <div class="acoes">
+        <a class="numero" href="tel:+5581993016666" aria-label="Ligar para (81) 99301-6666">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H4a2 2 0 0 0-2 2c.7 9 8 16.3 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3-.7a2 2 0 0 0-2 .5L13 16a15 15 0 0 1-5-5l1.3-1.5a2 2 0 0 0 .4-2L9 4.6A2 2 0 0 0 7 3Z"/></svg>
+          (81) 99301-6666
+        </a>
+        <button id="copiar" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>
+          <span>Copiar número</span>
+        </button>
+      </div>
+      <span role="status"></span>
+    </div>
+  </div>
+  <a class="assinatura" href="#inicio" aria-label="Romildo Gomes, voltar ao início">
+    <svg viewBox="0 0 1200 128" aria-hidden="true">
+      <title>ROMILDO GOMES</title>
+      <path style="--intervalo:0ms" d="M36.41 77.5V119H9.02V4.96H42.24Q83.57 4.96 83.57 38.66Q83.57 58.47 66.37 69.31L95.92 119H64.85L43.35 77.5ZM36.41 54.34H41.54Q55.9 54.34 55.9 40.06Q55.9 28.29 41.82 28.29H36.41Z"/>
+      <path style="--intervalo:115ms" d="M196.56 61.83Q196.56 90.61 184 105.58Q171.45 120.56 147.24 120.56Q123.38 120.56 110.66 105.51Q97.93 90.45 97.93 61.67Q97.93 33.2 110.59 18.19Q123.25 3.17 147.38 3.17Q171.59 3.17 184.07 18.07Q196.56 32.97 196.56 61.83ZM126.78 61.83Q126.78 94.9 147.24 94.9Q157.65 94.9 162.67 86.86Q167.7 78.83 167.7 61.83Q167.7 44.74 162.61 36.59Q157.51 28.44 147.38 28.44Q126.78 28.44 126.78 61.83Z"/>
+      <path style="--intervalo:230ms" d="M255.58 119 234.84 36.87H234.22Q235.67 57.85 235.67 69.47V119H211.4V4.96H247.88L269.03 85.93H269.59L290.32 4.96H326.88V119H301.7V69Q301.7 65.1 301.8 60.34Q301.91 55.59 302.74 37.02H302.12L281.66 119Z"/>
+      <path style="--intervalo:345ms" d="M345.25 119V4.96H372.79V119Z"/>
+      <path style="--intervalo:460ms" d="M391.24 119V4.96H418.63V94.12H457.68V119Z"/>
+      <path style="--intervalo:575ms" d="M556.51 59.56Q556.51 88.11 542.54 103.56Q528.56 119 503.25 119H470.44V4.96H505.54Q529.95 4.96 543.23 19Q556.51 33.04 556.51 59.56ZM528.08 60.66Q528.08 44.98 522.56 37.41Q517.05 29.85 505.81 29.85H497.84V93.73H503.94Q516.43 93.73 522.25 85.58Q528.08 77.43 528.08 60.66Z"/>
+      <path style="--intervalo:690ms" d="M666.1 61.83Q666.1 90.61 653.54 105.58Q640.99 120.56 616.78 120.56Q592.93 120.56 580.2 105.51Q567.47 90.45 567.47 61.67Q567.47 33.2 580.13 18.19Q592.79 3.17 616.92 3.17Q641.13 3.17 653.61 18.07Q666.1 32.97 666.1 61.83ZM596.32 61.83Q596.32 94.9 616.78 94.9Q627.19 94.9 632.22 86.86Q637.24 78.83 637.24 61.83Q637.24 44.74 632.15 36.59Q627.05 28.44 616.92 28.44Q596.32 28.44 596.32 61.83Z"/>
+      <path style="--intervalo:920ms" d="M751.47 52.23H795.24V113.7Q777.41 120.56 756.05 120.56Q732.61 120.56 719.81 105.27Q707.02 89.98 707.02 61.67Q707.02 34.06 721.03 18.69Q735.04 3.33 760.28 3.33Q769.85 3.33 778.35 5.35Q786.85 7.38 793.16 10.5L784.49 34.68Q773.53 28.6 760.42 28.6Q748.42 28.6 741.87 37.37Q735.31 46.15 735.31 62.45Q735.31 78.44 741.24 86.83Q747.17 95.21 758.34 95.21Q764.44 95.21 769.58 93.88V76.02H751.47Z"/>
+      <path style="--intervalo:1035ms" d="M907.32 61.83Q907.32 90.61 894.76 105.58Q882.21 120.56 858 120.56Q834.15 120.56 821.42 105.51Q808.69 90.45 808.69 61.67Q808.69 33.2 821.35 18.19Q834.01 3.17 858.14 3.17Q882.35 3.17 894.83 18.07Q907.32 32.97 907.32 61.83ZM837.54 61.83Q837.54 94.9 858 94.9Q868.41 94.9 873.44 86.86Q878.46 78.83 878.46 61.83Q878.46 44.74 873.37 36.59Q868.27 28.44 858.14 28.44Q837.54 28.44 837.54 61.83Z"/>
+      <path style="--intervalo:1150ms" d="M966.34 119 945.6 36.87H944.98Q946.43 57.85 946.43 69.47V119H922.16V4.96H958.64L979.79 85.93H980.35L1001.09 4.96H1037.64V119H1012.46V69Q1012.46 65.1 1012.57 60.34Q1012.67 55.59 1013.5 37.02H1012.88L992.42 119Z"/>
+      <path style="--intervalo:1265ms" d="M1116.22 119H1056.02V4.96H1116.22V29.69H1083.41V47.63H1113.79V72.36H1083.41V93.88H1116.22Z"/>
+      <path style="--intervalo:1380ms" d="M1196.81 84.37Q1196.81 94.98 1192.02 103.2Q1187.24 111.43 1178.22 116Q1169.21 120.56 1157.07 120.56Q1146.94 120.56 1140.08 118.96Q1133.21 117.36 1125.79 113.38V85.93Q1133.63 90.45 1142.09 92.99Q1150.55 95.52 1157.62 95.52Q1163.73 95.52 1166.57 93.14Q1169.41 90.76 1169.41 87.02Q1169.41 84.68 1168.27 82.93Q1167.13 81.17 1164.59 79.38Q1162.06 77.58 1151.1 72.04Q1141.19 66.97 1136.23 62.22Q1131.27 57.46 1128.88 51.3Q1126.48 45.13 1126.48 36.71Q1126.48 20.95 1136.68 12.14Q1146.87 3.33 1164.7 3.33Q1180.44 3.33 1196.81 11.52L1188.42 35.31Q1174.2 27.97 1163.87 27.97Q1158.53 27.97 1156.1 30.08Q1153.67 32.19 1153.67 35.31Q1153.67 38.66 1156.76 41.31Q1159.84 43.96 1173.51 50.98Q1186.61 57.61 1191.71 65.22Q1196.81 72.82 1196.81 84.37Z"/>
+    </svg>
+  </a>
+  <div class="fim">
+    <span>José Romildo Ramos Ferreira Gomes · OAB/PE 17.048</span>
+    <span>Recife, Pernambuco</span>
+    <a href="#inicio">Voltar ao topo</a>
+  </div>
+</footer>
+</div>
+<dialog aria-labelledby="assunto">
+<button aria-label="Fechar" class="fechar" type="button">×</button>
+<h2 id="assunto"></h2>
+<div class="conteudo"></div>
+<a
+  href="#contato"
+  class="group inline-flex items-center text-primary text-small no-underline hover:no-underline"
+
+>
+  <span class="relative inline-block w-4 h-4 flex-shrink-0">
+    <span class="absolute inset-0 bg-primary rounded-full transition-all duration-300 ease-out origin-center group-hover:scale-[3] group-hover:bg-diamond-gradient"></span>
+  </span>
+  
+  <span class="ml-3 transition-all duration-300 ease-out group-hover:ml-5">Entre em contato</span>
+</a>
+</dialog>
+</body><!--
+Open Sans ExtraBold. Digitized data copyright (c) 2010-2011, Google Corporation.
+Letras convertidas em curvas SVG com ajuste de proporções e espaçamento.
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+-->
+</html>
